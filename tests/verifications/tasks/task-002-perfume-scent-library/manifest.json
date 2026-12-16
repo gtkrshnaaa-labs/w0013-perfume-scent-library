@@ -26,16 +26,16 @@
     "title": "Maison Sillage Perfume House complete site from PRD",
     "summary": "Design stock perfume house site with fragrance library, scent note reference, discovery set tray, and private visit.",
     "status": "verified",
-    "revision": 1,
-    "created_at": "2026-12-16T12:38:17.700153Z",
-    "sealed_at": "2026-12-16T12:38:17.700153Z"
+    "revision": 2,
+    "created_at": "2026-12-16T21:58:32.125648Z",
+    "sealed_at": "2026-12-16T21:58:32.125648Z"
   },
   "project": {
     "name": "Maison Sillage Perfume House",
     "path": "w0013-perfume-scent-library",
     "branch": "devv",
-    "commit": "aaf4e909c998cf75d6dd2d7c1ab7409a6dd8b7ce",
-    "task_file": "tasks/003-unique-original-redesign.md"
+    "commit": "021b609d45ce05e2b9244178b807f36b3d329079",
+    "task_file": "tasks/003-redesign-unique-layout-and-sections.md"
   },
   "environment": {
     "delivery": "Static site plus Docker nginx bundle",
@@ -50,8 +50,8 @@
   "tests": {
     "command": "npx playwright test --config tests/playwright.config.js",
     "spec": "tests/e2e/site.spec.js",
-    "expected": 11,
-    "passed": 11,
+    "expected": 10,
+    "passed": 10,
     "failed": 0,
     "flaky": 0
   },
@@ -76,7 +76,7 @@
     {
       "id": "home-desktop",
       "file": "01-home-desktop.jpg",
-      "relativePath": "screenshots/run-001/01-home-desktop.jpg",
+      "relativePath": "screenshots/run-002/01-home-desktop.jpg",
       "state": "desktop",
       "page": "/",
       "feature": "home",
@@ -90,13 +90,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "5e138d9836d78a0a222db72ab95bb39e7f4ecf4c16914935e21382aec77fe8a2",
-      "bytes": 258033
+      "sha256": "bce5f661c770284e83cd096beb0819aa0ce0bb997494a6e94b98ed42b3bd60e9",
+      "bytes": 322447
     },
     {
       "id": "home-mobile",
       "file": "02-home-mobile.jpg",
-      "relativePath": "screenshots/run-001/02-home-mobile.jpg",
+      "relativePath": "screenshots/run-002/02-home-mobile.jpg",
       "state": "mobile",
       "page": "/",
       "feature": "home",
@@ -110,13 +110,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "94d58f3893431456cf4318d57781001a215c5c8710ef3ddd42d9920e0aa939c1",
-      "bytes": 184262
+      "sha256": "1e5796f296514fd07add420969ee584bcefaccce656435fcae3e14cf973df109",
+      "bytes": 232369
     },
     {
       "id": "catalog-desktop",
       "file": "03-catalog-desktop.jpg",
-      "relativePath": "screenshots/run-001/03-catalog-desktop.jpg",
+      "relativePath": "screenshots/run-002/03-catalog-desktop.jpg",
       "state": "desktop",
       "page": "/pages/fragrances.html",
       "feature": "catalog",
@@ -130,13 +130,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "c58f7a1bf41776156354f577cbc7cd41d02e85686b17b3f8a7ceaf32437a7cca",
-      "bytes": 151553
+      "sha256": "fb6ac22fb246c28c5997ea565af562e24336f657fe72b2b3e7c6af0132c01419",
+      "bytes": 228553
     },
     {
       "id": "catalog-mobile",
       "file": "04-catalog-mobile.jpg",
-      "relativePath": "screenshots/run-001/04-catalog-mobile.jpg",
+      "relativePath": "screenshots/run-002/04-catalog-mobile.jpg",
       "state": "mobile",
       "page": "/pages/fragrances.html",
       "feature": "catalog",
@@ -150,13 +150,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "8dda2425046942cb276a8b8db606539280ae0e17a437b25d9964f8a262314052",
-      "bytes": 101579
+      "sha256": "d996153abb4f1542b24aa9f2322a8c47973380e00ba31363c906421c9461e748",
+      "bytes": 172434
     },
     {
       "id": "catalog-search-results",
       "file": "05-catalog-search-results.jpg",
-      "relativePath": "screenshots/run-001/05-catalog-search-results.jpg",
+      "relativePath": "screenshots/run-002/05-catalog-search-results.jpg",
       "state": "search results",
       "page": "/pages/fragrances.html",
       "feature": "search",
@@ -170,13 +170,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "a4da31be4e19f37e40dda2fe0542cc6ba8d61b44a504e7e0f1789312e7ffbdef",
-      "bytes": 81608
+      "sha256": "90e3ce362e664c419170765085341852d71609b0e93e4e57ba5e92021940d8c8",
+      "bytes": 99518
     },
     {
       "id": "catalog-filter",
       "file": "06-catalog-filter.jpg",
-      "relativePath": "screenshots/run-001/06-catalog-filter.jpg",
+      "relativePath": "screenshots/run-002/06-catalog-filter.jpg",
       "state": "filter applied",
       "page": "/pages/fragrances.html",
       "feature": "filter",
@@ -190,13 +190,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "866b5619b0d751ae81399718bd86c6e7b8f7f41f47d06874cf858b5ab8461387",
-      "bytes": 80882
+      "sha256": "7ff2a55c20f5a447181bca783a7247c33d2a53eeb7ba5407a9191bc8c98929c6",
+      "bytes": 99328
     },
     {
       "id": "catalog-empty-state",
       "file": "07-catalog-empty-state.jpg",
-      "relativePath": "screenshots/run-001/07-catalog-empty-state.jpg",
+      "relativePath": "screenshots/run-002/07-catalog-empty-state.jpg",
       "state": "empty state",
       "page": "/pages/fragrances.html",
       "feature": "search",
@@ -210,13 +210,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "46d64e30afc57ec55f307940ba6a4f396f2008f265ae63ea78a346ea7070ef52",
-      "bytes": 85025
+      "sha256": "ed4423502535a59bbfe66ca1ccd2dc736e1a3524842aec604722c47f5acf454a",
+      "bytes": 93195
     },
     {
       "id": "catalog-quick-look-modal",
       "file": "08-catalog-quick-look-modal.jpg",
-      "relativePath": "screenshots/run-001/08-catalog-quick-look-modal.jpg",
+      "relativePath": "screenshots/run-002/08-catalog-quick-look-modal.jpg",
       "state": "modal open",
       "page": "/pages/fragrances.html",
       "feature": "quick look dialog",
@@ -230,13 +230,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "703941fb5a27c000a3da5abcbd43f1232a932fdc652195862a2b3ea147f044ae",
-      "bytes": 42408
+      "sha256": "5bb9d5056345929bfdcbbb9650c332cfad5329832993b7c98be4d5c4e8403a5d",
+      "bytes": 78878
     },
     {
       "id": "tray-empty-desktop",
       "file": "09-tray-empty-desktop.jpg",
-      "relativePath": "screenshots/run-001/09-tray-empty-desktop.jpg",
+      "relativePath": "screenshots/run-002/09-tray-empty-desktop.jpg",
       "state": "empty drawer",
       "page": "/pages/fragrances.html",
       "feature": "tray drawer",
@@ -250,13 +250,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "5af4646ac18c7dc69844d93e939132fb3df9f23ce74cabf6a47f37442d62c9ee",
-      "bytes": 32627
+      "sha256": "c61f55ab262e37cb929d95bb3dccd3852ee9eff0a2dcf22581fb71c5d4c35384",
+      "bytes": 84306
     },
     {
       "id": "tray-filled-desktop",
       "file": "10-tray-filled-desktop.jpg",
-      "relativePath": "screenshots/run-001/10-tray-filled-desktop.jpg",
+      "relativePath": "screenshots/run-002/10-tray-filled-desktop.jpg",
       "state": "filled drawer",
       "page": "/pages/fragrances.html",
       "feature": "tray drawer",
@@ -270,13 +270,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "2271e9e7b935688ad152edf856af5383579a6e941e2976a695e7a029ab898154",
-      "bytes": 31316
+      "sha256": "e0a871481d6760fd9dc526931e0602495f3ba0278334aca8a957776d3dc6918c",
+      "bytes": 78864
     },
     {
       "id": "catalog-favorites",
       "file": "11-catalog-favorites.jpg",
-      "relativePath": "screenshots/run-001/11-catalog-favorites.jpg",
+      "relativePath": "screenshots/run-002/11-catalog-favorites.jpg",
       "state": "favorite saved",
       "page": "/pages/fragrances.html",
       "feature": "favorites",
@@ -290,13 +290,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "6f8172596c75808a7612f948417bffb59b97b650603ca722db9632466871f127",
-      "bytes": 154840
+      "sha256": "b9cf1966cd7c0400c75b8c697df79847b62ea5f0d6956f3f22ee39a9af8efe9c",
+      "bytes": 237874
     },
     {
       "id": "detail-desktop",
       "file": "12-detail-desktop.jpg",
-      "relativePath": "screenshots/run-001/12-detail-desktop.jpg",
+      "relativePath": "screenshots/run-002/12-detail-desktop.jpg",
       "state": "desktop",
       "page": "/pages/fragrances/nocturne-oud.html",
       "feature": "item detail",
@@ -310,13 +310,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "16f3fe1b86ecbfe0c1eda38b71bb4ab5c3f01d830e51502a4c4e373280cffabb",
-      "bytes": 155656
+      "sha256": "349af7b00948226fb832a7f2aca1c41ec06b7666bfe7982213c4cbaa5c8264df",
+      "bytes": 187477
     },
     {
       "id": "detail-mobile",
       "file": "13-detail-mobile.jpg",
-      "relativePath": "screenshots/run-001/13-detail-mobile.jpg",
+      "relativePath": "screenshots/run-002/13-detail-mobile.jpg",
       "state": "mobile",
       "page": "/pages/fragrances/nocturne-oud.html",
       "feature": "item detail",
@@ -330,13 +330,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "d38307b1e029bbfbf3986e7fdef542726166390738a05dc88d8d8b6a4184c7cb",
-      "bytes": 123982
+      "sha256": "c1b73684b3bf254927d4e4a36fa36ede69690fb53b71028b5beb4facf0f8c179",
+      "bytes": 153791
     },
     {
       "id": "journal-index",
       "file": "14-journal-index.jpg",
-      "relativePath": "screenshots/run-001/14-journal-index.jpg",
+      "relativePath": "screenshots/run-002/14-journal-index.jpg",
       "state": "desktop",
       "page": "/pages/journal.html",
       "feature": "journal index",
@@ -350,13 +350,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "ba193956ff4a0ab3a2153a7741740937db911f886ccfdef60d11d3f5cc4c5b13",
-      "bytes": 138006
+      "sha256": "ab2a3e1ba6129790796a088718516de45a7abe583e71ac98da52f62e315a7308",
+      "bytes": 126755
     },
     {
       "id": "journal-post",
       "file": "15-journal-post.jpg",
-      "relativePath": "screenshots/run-001/15-journal-post.jpg",
+      "relativePath": "screenshots/run-002/15-journal-post.jpg",
       "state": "desktop",
       "page": "/pages/journal/why-we-rest-fragrances.html",
       "feature": "journal article",
@@ -370,13 +370,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "5cb7bd1470def4b1150125cd16da7058c220c89286683f39dc71e2b42dafc499",
-      "bytes": 102557
+      "sha256": "b032326e86a1ac6f6c04993b4ef1cafcf5284800dab3c0efb056253a976af9f9",
+      "bytes": 124748
     },
     {
       "id": "notes-desktop",
       "file": "16-notes-desktop.jpg",
-      "relativePath": "screenshots/run-001/16-notes-desktop.jpg",
+      "relativePath": "screenshots/run-002/16-notes-desktop.jpg",
       "state": "desktop",
       "page": "/pages/notes.html",
       "feature": "notes",
@@ -390,13 +390,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "d7953eebf4de86c6d1a1f3851b7ec6521643a2ed8050eceb87c25cf08a13e79f",
-      "bytes": 108429
+      "sha256": "da07eb30c4a47163c9fcbe46ebbab8bf5ce97dfeb4709f55faf63c5616a06cb2",
+      "bytes": 124058
     },
     {
       "id": "atelier-desktop",
       "file": "17-atelier-desktop.jpg",
-      "relativePath": "screenshots/run-001/17-atelier-desktop.jpg",
+      "relativePath": "screenshots/run-002/17-atelier-desktop.jpg",
       "state": "desktop",
       "page": "/pages/atelier.html",
       "feature": "atelier",
@@ -410,20 +410,20 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "cd3fe95ac71682e2a226f0469fe9116a6e661fc95283490cb388c691c2bd1969",
-      "bytes": 104164
+      "sha256": "1c9cb9527d47a44b22ab49015dbfa134d2784a42a5b564e38aca1c8501bd4721",
+      "bytes": 118615
     }
   ],
   "latest": {
-    "runId": "run-001",
-    "revision": 1,
+    "runId": "run-002",
+    "revision": 2,
     "status": "verified",
     "packageScore": 100,
     "score": 100,
-    "runAt": "2026-12-16T12:38:17.700153Z",
-    "markdownSha256": "fcdb0e491a515ba5c83176fc2121a1f4f0031b52ad8415202f2450e3e957c01d",
-    "pdfSha256": "6f41dabfb3bb6af5c01d6c903dcc187e34606d8500f367466bd221945b710e29",
-    "seal": "1f47d21de4c7b6228c7dda66c140722daede6032b503dd1771267ce0c2ce21f3"
+    "runAt": "2026-12-16T21:58:32.125648Z",
+    "markdownSha256": "5c05b84b2de547dd674f19fa13097f6fedfb52ad57d390a9860050caf05ded71",
+    "pdfSha256": "7bc72d02b9353407595cc4b7cf325ac9ff3d1122ed3fcf75dba2cec80b24dbe7",
+    "seal": "6759fbb8995c0ad6ea1bf7884a1f4caf51463bb7edcc8df278fb9a86d8b6a8f8"
   },
   "summary": {
     "total": 17,
@@ -442,11 +442,19 @@
       "runId": "run-001",
       "date": "2026-12-16T12:38:17.700153Z",
       "summary": "Initial sealed verification package with 17 reviewed screenshots."
+    },
+    {
+      "revision": 2,
+      "status": "verified",
+      "score": 100,
+      "runId": "run-002",
+      "date": "2026-12-16T21:58:32.125648Z",
+      "summary": "Revision 2 replaces the shared template with a bespoke original design and recaptures 17 reviewed screenshots."
     }
   ],
   "seal": {
     "algorithm": "sha256",
-    "digest": "1f47d21de4c7b6228c7dda66c140722daede6032b503dd1771267ce0c2ce21f3",
+    "digest": "6759fbb8995c0ad6ea1bf7884a1f4caf51463bb7edcc8df278fb9a86d8b6a8f8",
     "covers": "scope, run, revision, status, package score, screenshot hashes and scores"
   }
 }

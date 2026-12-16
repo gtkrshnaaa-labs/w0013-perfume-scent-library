@@ -1,15 +1,15 @@
 {
   "schema": "verification-index/v1",
   "project": "Maison Sillage Perfume House",
-  "updated_at": "2026-12-16T12:38:18.558014Z",
+  "updated_at": "2026-12-16T21:58:33.063946Z",
   "packages": [
     {
       "id": "task-002-perfume-scent-library",
       "path": "tasks/task-002-perfume-scent-library",
       "status": "verified",
-      "revision": 1,
+      "revision": 2,
       "score": 100,
-      "seal": "1f47d21de4c7b6228c7dda66c140722daede6032b503dd1771267ce0c2ce21f3"
+      "seal": "6759fbb8995c0ad6ea1bf7884a1f4caf51463bb7edcc8df278fb9a86d8b6a8f8"
     }
   ]
 }
