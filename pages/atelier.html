@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <base href="../" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Atelier | Maison Sillage</title>
+    <meta name="description" content="Design stock perfume house site with fragrance library, scent note reference, discovery set tray, and private visit." />
+    <meta name="author" content="gtkrshnaaa" />
+    <meta name="creator" content="gtkrshnaaa" />
+    <meta name="publisher" content="gtkrshnaaa" />
+    <link rel="author" href="https://github.com/gtkrshnaaa" />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Italiana&family=Josefin+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="src/styles/site.css" />
+  </head>
+  <body data-page="atelier" data-nav="atelier">
+    <a href="#main-content" class="skip-link">Skip to content</a>
+    <header id="site-header" class="site-header"></header>
+
+    <main id="main-content" class="page-main" tabindex="-1">
+      <section class="page-hero">
+        <p class="eyebrow">Visit the house</p>
+        <h1>The scent bar sits behind a quiet courtyard.</h1>
+        <p class="lede">Visits are by appointment so a perfumer can guide you through the library without rush.</p>
+      </section>
+      <section class="section info-section" aria-label="Atelier">
+        <div class="info-block">
+          <h2>Private fitting</h2>
+          <p>A thirty-minute session covers the full library, skin trials, and a three-fragrance discovery set.</p>
+          <ul class="info-list"><li>Tuesday to Saturday, 11:00 to 18:00</li><li>Appointment only</li><li>Discovery set included with fitting</li></ul>
+        </div>
+        <div class="info-block">
+          <h2>The atelier</h2>
+          <p>Maison Sillage makes and bottles every fragrance on site in small batches. The bench and library are one room.</p>
+          <div class="info-cards"><article class="info-card"><h3>Address</h3><p>6 Sillage Court, behind the flower courtyard.</p></article><article class="info-card"><h3>Public transport</h3><p>Eight minutes from Old Gate station.</p></article><article class="info-card"><h3>Access</h3><p>Step-free entrance from the courtyard side.</p></article></div>
+        </div>
+        <div class="info-block">
+          <h2>Private events</h2>
+          <p>We host small scent evenings for up to eight guests. Tell us the date and we will prepare three fragrances and a short talk.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer id="site-footer" class="site-footer"></footer>
+    <div id="item-modal" class="modal-backdrop" aria-hidden="true"></div>
+    <div id="tray-drawer" class="drawer-backdrop" aria-hidden="true"></div>
+    <div id="live-toast" class="live-toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+    <script src="src/data/site.data.js" defer></script>
+    <script src="src/data/items.data.js" defer></script>
+    <script src="src/data/blog.data.js" defer></script>
+    <script src="src/state/store.js" defer></script>
+    <script src="src/lib/focus-trap.js" defer></script>
+    <script src="src/components/cards.js" defer></script>
+    <script src="src/components/header.js" defer></script>
+    <script src="src/components/footer.js" defer></script>
+    <script src="src/components/modal.js" defer></script>
+    <script src="src/components/drawer.js" defer></script>
+    <script src="src/pages/home.js" defer></script>
+    <script src="src/pages/catalog.js" defer></script>
+    <script src="src/pages/detail.js" defer></script>
+    <script src="src/pages/journal.js" defer></script>
+    <script src="src/pages/info.js" defer></script>
+    <script src="src/main.js" defer></script>
+  </body>
+</html>
